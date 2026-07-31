@@ -1,0 +1,11 @@
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/lib/libraylib.a
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/include/raylib.h
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/include/rcamera.h
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/include/rlgl.h
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/include/raymath.h
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/lib/pkgconfig/raylib.pc
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/lib/cmake/raylib/raylib-config-version.cmake
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/lib/cmake/raylib/raylib-config-version.cmake
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/lib/cmake/raylib/raylib-config.cmake
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/lib/cmake/raylib/raylib-targets.cmake
+/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/lib/cmake/raylib/raylib-targets-debug.cmake

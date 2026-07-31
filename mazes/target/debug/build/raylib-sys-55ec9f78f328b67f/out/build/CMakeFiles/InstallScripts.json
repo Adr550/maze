@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/build/cmake_install.cmake",
+		"/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/build/raylib/cmake_install.cmake",
+		"/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/build/raylib/external/glfw/cmake_install.cmake",
+		"/Users/luisestrada/Desktop/maze/mazes/target/debug/build/raylib-sys-55ec9f78f328b67f/out/build/raylib/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
